@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página informativa del DOM</title>
+    <link rel="stylesheet" href="Css/estilos.css">
+</head>
+<body>
+<h1>Document Object Model (DOM)</h1>
+<p>
+    Información básica del DOM, el objeto document y ejemplos con JavaScript.
+</p>
+<header>Empresa Desarollo Web Online</header>
+<hr>
+<nav>
+    <a href="#definicion">Definicion</a>
+    <a href="#caracteristicas">Caracteristicas</a>
+    <a href="#utilidad">Utilidad</a>
+    <a href="#document">Document</a>
+    <a href="#ejemplos">Ejemplos</a>
+</nav>
+<hr>
+<section id="definicion">
+    <h2>¿Qué es el DOM?</h2>
+    <p>
+        El DOM (Document Object Model) es la representación de una página web en forma de árbol ,permite que JavaScript acceda y modifique los elementos HTML como objetos.
+    </p>
+</section>
+<hr>
+<section id="caracteristicas">
+    <h2>Características principales</h2>
+    <ul>
+        <li>Representa el documento como un árbol de nodos.</li>
+        <li>Permite acceder a elementos por id, etiqueta o clase.</li>
+        <li>Se puede modificar contenido con innerHTML o textContent.</li>
+        <li>Permite manejar eventos (click, teclado, etc).</li>
+    </ul>
+</section>
+<section id="utilidad">
+    <h2>¿Para qué sirve el DOM?</h2>
+    <p>
+    El DOM sirve para hacer páginas dinámicas: cambiar textos, estilos, imágenes,
+    validar formularios y responder a eventos como clics o teclas usando JavaScript.
+    </p>
+</section>
+<hr>
+<aside id="document">
+    <h2>Metodos Comunes de Objet Document</h2>
+    <ol>
+        <li>getElementById("id")</li>
+        <li>querySelector("selector")</li>
+        <li>querySelectorAll("selector")</li>
+        <li>innerHTML / textContent</li>
+    </ol>
+</aside>
+<hr>
+    <section id="ejemplos">
+        <h2>Ejemplos interactivos</h2>
+
+        <p id="demo">Aqui estara el mensaje..</p>
+        <button id="btnTexto">Pulsar</button>
+
+        <button id="btnToggle">Mostrar/Ocultar</button>
+        <div id="caja" style="display:none;">
+            <p>
+                El DOM permite recorrer nodos como parentNode y children.
+            </p>
+        </div>
+    </section>
+</div>
+<footer>
+    <p>
+        <strong>Fuente</strong>
+        ESCARCENA, M. Programación páginas Web: JavaScript y PHP. 1. ed. Paracuellos de Jarama, Madrid: RA-MA Editorial, 2020. 155 p. Disponible en: https://elibro.net/es/ereader/itsqmet/222656?page=41. Consultado en: 27 Jan 2026
+    </p>
+</footer>
+</body>
+</html>
